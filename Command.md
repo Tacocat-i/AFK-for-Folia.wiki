@@ -1,2 +1,0 @@
-/afk  
-/afkreload(op)
