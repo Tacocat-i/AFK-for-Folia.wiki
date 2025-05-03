@@ -1,0 +1,1 @@
+%isAFK% : Would be what you set in config.yml when player is AFK. You can put it in TAB Plugin or where ever you want.
